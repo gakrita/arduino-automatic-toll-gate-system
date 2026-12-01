@@ -47,5 +47,4 @@ This project introduces the following concepts:
 
 ## 📱 Demo
 
-Watch the project in action on Instagram:
-**@rita.edtech**
+Watch the project in action on Instagram: **[@rita.edtech](https://www.instagram.com/rita.edtech/)**
